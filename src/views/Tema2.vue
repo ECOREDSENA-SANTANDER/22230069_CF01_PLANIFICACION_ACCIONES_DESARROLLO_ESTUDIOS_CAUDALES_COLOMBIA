@@ -198,7 +198,7 @@
                 td Muy alta.
                 td Muy alta.
               tr
-                td Eco hidráulica.
+                td Ecohidráulica.
                 td Ecosistemas y modelos numéricos.
                 td Modelación integrada.
                 td Muy alta.
@@ -963,7 +963,7 @@
         .h-100.bg4.p-4
           .caja-img.mb-4
             img(src='@/assets/curso/tema2/30.svg')
-          h4.mb-4.text-center Metodología eco hidráulica
+          h4.mb-4.text-center Metodología ecohidráulica
           p.mb-0 Permitía relacionar las condiciones hidráulicas con los requerimientos de hábitat de determinadas especies, aunque no integraba por sí sola todos los componentes sociales y productivos.
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
